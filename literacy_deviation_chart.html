@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300, "fill": "#F2F2F2", "stroke": null}}, "data": {"name": "data-55d3f59618bff6b4b177dcc24b99805e"}, "mark": {"type": "bar"}, "encoding": {"color": {"field": "Deviation from Adult Baseline", "scale": {"range": "heatmap"}, "type": "quantitative"}, "tooltip": [{"field": "Region", "type": "nominal"}, {"field": "Age Group", "type": "nominal"}, {"field": "Deviation from Adult Baseline", "type": "quantitative"}], "x": {"axis": {"labelAngle": -45}, "field": "Region", "sort": "y", "title": "Region", "type": "nominal"}, "y": {"field": "Deviation from Adult Baseline", "title": "Deviation from Adult Literacy Rate", "type": "quantitative"}}, "params": [{"name": "param_13", "select": {"type": "interval", "encodings": ["x", "y"]}, "bind": "scales"}], "title": "Deviation in Literacy Rate from Adult Baseline by Region and Age Group", "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-55d3f59618bff6b4b177dcc24b99805e": [{"Region": "Central and Southern Asia", "Adult (25-64 yrs)": 73.72, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 19.14}, {"Region": "Central Asia", "Adult (25-64 yrs)": 99.89, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 0.030000000000001137}, {"Region": "Eastern and South-Eastern Asia", "Adult (25-64 yrs)": 97.86, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 1.480000000000004}, {"Region": "Eastern Asia", "Adult (25-64 yrs)": 98.42, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 1.2099999999999937}, {"Region": "Europe and Northern America", "Adult (25-64 yrs)": 99.46, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 0.21000000000000796}, {"Region": "Landlocked Developing Countries", "Adult (25-64 yrs)": 65.0, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 11.829999999999998}, {"Region": "Latin America and the Caribbean", "Adult (25-64 yrs)": 95.26, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 3.339999999999989}, {"Region": "Least Developed Countries", "Adult (25-64 yrs)": 63.47, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 16.230000000000004}, {"Region": "Northern Africa", "Adult (25-64 yrs)": 72.05, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 17.430000000000007}, {"Region": "Northern Africa and Western Asia", "Adult (25-64 yrs)": 82.16, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 10.230000000000004}, {"Region": "Northern America", "Adult (25-64 yrs)": 99.39, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 0.23000000000000398}, {"Region": "Small Island Developing States", "Adult (25-64 yrs)": 83.2, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 4.719999999999999}, {"Region": "South-Eastern Asia", "Adult (25-64 yrs)": 96.35, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 2.490000000000009}, {"Region": "Southern Asia", "Adult (25-64 yrs)": 72.65, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 19.97999999999999}, {"Region": "Sub-Saharan Africa", "Adult (25-64 yrs)": 65.04, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 13.699999999999989}, {"Region": "Western Asia", "Adult (25-64 yrs)": 90.61, "Age Group": "Youth Deviation", "Deviation from Adult Baseline": 4.430000000000007}, {"Region": "Central and Southern Asia", "Adult (25-64 yrs)": 73.72, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -28.97}, {"Region": "Central Asia", "Adult (25-64 yrs)": 99.89, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -0.7399999999999949}, {"Region": "Eastern and South-Eastern Asia", "Adult (25-64 yrs)": 97.86, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -10.89}, {"Region": "Eastern Asia", "Adult (25-64 yrs)": 98.42, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -10.710000000000008}, {"Region": "Europe and Northern America", "Adult (25-64 yrs)": 99.46, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -2.4599999999999937}, {"Region": "Landlocked Developing Countries", "Adult (25-64 yrs)": 65.0, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -12.46}, {"Region": "Latin America and the Caribbean", "Adult (25-64 yrs)": 95.26, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -11.170000000000002}, {"Region": "Least Developed Countries", "Adult (25-64 yrs)": 63.47, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -23.049999999999997}, {"Region": "Northern Africa", "Adult (25-64 yrs)": 72.05, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -36.519999999999996}, {"Region": "Northern Africa and Western Asia", "Adult (25-64 yrs)": 82.16, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -23.519999999999996}, {"Region": "Northern America", "Adult (25-64 yrs)": 99.39, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -1.9200000000000017}, {"Region": "Small Island Developing States", "Adult (25-64 yrs)": 83.2, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -4.25}, {"Region": "South-Eastern Asia", "Adult (25-64 yrs)": 96.35, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -12.989999999999995}, {"Region": "Southern Asia", "Adult (25-64 yrs)": 72.65, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -29.74000000000001}, {"Region": "Sub-Saharan Africa", "Adult (25-64 yrs)": 65.04, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -24.510000000000005}, {"Region": "Western Asia", "Adult (25-64 yrs)": 90.61, "Age Group": "Elderly Deviation", "Deviation from Adult Baseline": -13.739999999999995}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>
